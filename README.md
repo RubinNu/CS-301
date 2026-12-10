@@ -40,9 +40,9 @@ Critical: R-01 (20), R-02 (15), R-03 (15). High: R-04 (12), R-05 (12), R-06 (10)
 | Artefact | Story and task | Jira task owner |
 |---|---|---|
 | [A2-1_Secure_API_Authentication.docx](EPA-IS-2/A2-1_Secure_API_Authentication.docx) | SCRUM-6 / SCRUM-9 | Abdessamad Khairate |
-| [A2-4_Secure_Metadata_Transfer.docx](EPA-IS-2/A2-4_Secure_Metadata_Transfer.docx) | SCRUM-7 / SCRUM-10 | Unassigned |
-| [A2-2_Trust_Architecture.docx](EPA-IS-2/A2-2_Trust_Architecture.docx) | SCRUM-8 / SCRUM-11 | Unassigned |
-| [A2-2_trust_architecture.png](EPA-IS-2/A2-2_trust_architecture.png) | SCRUM-8 / SCRUM-11 | Unassigned |
-| [A2-3_Control_Matrix.xlsx](EPA-IS-2/A2-3_Control_Matrix.xlsx) | SCRUM-8 / SCRUM-12 | Unassigned |
+| [A2-4_Secure_Metadata_Transfer.docx](EPA-IS-2/A2-4_Secure_Metadata_Transfer.docx) | SCRUM-7 / SCRUM-10 | Yamaç |
+| [A2-2_Trust_Architecture.docx](EPA-IS-2/A2-2_Trust_Architecture.docx) | SCRUM-8 / SCRUM-11 | Selin Ekinci |
+| [A2-2_trust_architecture.png](EPA-IS-2/A2-2_trust_architecture.png) | SCRUM-8 / SCRUM-11 | Selin Ekinci |
+| [A2-3_Control_Matrix.xlsx](EPA-IS-2/A2-3_Control_Matrix.xlsx) | SCRUM-8 / SCRUM-12 | Rubin-Mehmet |
 
 Workbook owners are proposed operational roles. Test methods and expected outcomes are design evidence. Execution and team review are pending.
